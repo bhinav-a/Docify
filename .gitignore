@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Classified document folders
+aadhar/
+marksheet/
+medical_reports/
+Pan_Card/
+classified_documents/
+
+# Python and Temp folders
+venv/
+__pycache__/
+temp_uploads/
